@@ -1,0 +1,16 @@
+INSTALLATION
+============
+
+1. Download and extract this package.
+2. Open your GitHub profile repository: https://github.com/abdalladot99/abdalladot99
+3. Upload the CONTENTS of this folder to the repository root (do not upload the outer github-profile-package folder itself).
+   The repository should contain:
+     README.md
+     assets/typing.gif
+     .github/workflows/generate-snake.yml
+4. Commit the changes to the main branch.
+5. Open the repository's Actions tab and run "Generate Contribution Snake" once if it does not start automatically. The workflow runs on pushes to main and refreshes the contribution animation daily.
+6. In Settings > Actions > General > Workflow permissions, select "Read and write permissions" if the workflow cannot create or update the output branch.
+7. After the workflow completes successfully, refresh the profile page. The contribution snake is published to the output branch and the README will display it.
+
+The typing animation is included locally in assets/typing.gif. The contribution snake requires the included GitHub Actions workflow and its first successful run.
