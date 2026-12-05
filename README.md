@@ -281,19 +281,26 @@ These repositories highlight practical implementations, architecture exercises, 
 <!-- ============================ ANALYTICS ============================ -->
 ## 📊 GitHub Analytics &amp; Developer Activity
 
-### Overview
+<table align="center" width="100%">
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <h3 align="center">Overview</h3>
+      <a href="https://github.com/abdalladot99">
+        <img src="./images/userstats.svg" width="100%" alt="GitHub overview statistics and language distribution" />
+      </a>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <h3 align="center">Contribution Streak</h3>
+      <img src="https://streak-stats.demolab.com?user=abdalladot99&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117&amp;ring=38BDF8&amp;fire=A78BFA&amp;currStreakLabel=38BDF8&amp;card_width=420&amp;card_height=170" width="100%" alt="GitHub contribution streak: total contributions, current streak, and longest streak" />
+    </td>
+  </tr>
+</table>
+
 <p align="center">
-  <a href="https://github.com/abdalladot99">
-    <img src="./images/userstats.svg" width="96%" alt="GitHub statistics generated automatically by GitHub Actions" />
-  </a>
+  <sub>Overview summarizes profile statistics and language distribution. Contribution Streak shows the number of consecutive active contribution days.</sub>
 </p>
 
-### Contribution Streak
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=abdalladot99&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117&amp;ring=38BDF8&amp;fire=A78BFA&amp;currStreakLabel=38BDF8" width="90%" alt="GitHub contribution streak" />
-</p>
-
-> The main statistics and language distribution above are generated into this repository by GitHub Actions. The contribution streak is provided by a community-hosted service and may occasionally be affected by service availability.
+> The overview card is generated into this repository by GitHub Actions. The streak card uses a community-hosted service and may occasionally be affected by service availability.
 
 <!-- ============================ CONTRIBUTIONS ============================ -->
 ## 🐍 Contribution Snake
@@ -301,21 +308,30 @@ These repositories highlight practical implementations, architecture exercises, 
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdalladot99/abdalladot99/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abdalladot99/abdalladot99/output/github-contribution-grid-snake.svg" />
-    <img src="./assets/snake-first-run.svg" width="100%" alt="GitHub contribution snake animation" />
+    <img src="./assets/snake-first-run.svg" width="88%" alt="Animated snake moving across the GitHub contribution calendar" />
   </picture>
+</p>
+<p align="center">
+  <sub>This is an animation of the contribution calendar, not a list of commit messages or comments.</sub>
 </p>
 
 ## 🌌 3D Contribution Calendar
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
-    <img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="Animated 3D GitHub contribution calendar" />
+    <img src="./profile-3d-contrib/profile-green-animate.svg" width="88%" alt="Animated 3D visualization of the GitHub contribution calendar" />
   </picture>
 </p>
 <p align="center">
-  <sub>Contribution visuals are refreshed automatically by the workflows in this repository.</sub>
+  <sub>This is the same daily contribution history displayed as a 3D calendar, not a separate activity count.</sub>
+</p>
+<p align="center">
+  <sub>GitHub counts eligible commits, issues, pull requests, PR reviews, discussions, repository creation, and forks. Public activity is shown by default; private activity appears only when enabled in profile settings, and its details remain anonymized.</sub>
 </p>
 
+<p align="center">
+  <sub>Contribution visuals are refreshed automatically by the workflows in this repository.</sub>
+</p>
 <p align="center">
   <img src="./assets/animated-divider-v2.svg" width="100%" alt="Animated divider" />
 </p>
