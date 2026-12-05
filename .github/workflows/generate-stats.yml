@@ -4,9 +4,19 @@ on:
   schedule:
     - cron: "23 3 * * *"
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "README.md"
+      - ".github/workflows/generate-stats.yml"
 
 permissions:
   contents: write
+
+concurrency:
+  group: github-profile-analytics-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   stats:

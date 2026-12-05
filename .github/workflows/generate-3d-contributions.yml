@@ -4,9 +4,19 @@ on:
   schedule:
     - cron: "41 3 * * *"
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "README.md"
+      - ".github/workflows/generate-3d-contributions.yml"
 
 permissions:
   contents: write
+
+concurrency:
+  group: profile-3d-contributions-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   build:

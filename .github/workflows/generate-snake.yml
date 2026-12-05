@@ -14,6 +14,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: contribution-snake-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   generate:
     runs-on: ubuntu-latest
@@ -22,22 +26,14 @@ jobs:
       - name: Checkout profile repository
         uses: actions/checkout@v6
 
-      - name: Generate snake SVG and GIF
+      - name: Generate snake SVGs and GIF
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
-          gif_out_path: dist/github-contribution-grid-snake.gif
-          svg_out_path: dist/github-contribution-grid-snake.svg
-          # A second SVG uses GitHub's dark color palette.
-          # The action accepts query parameters on the output path.
-          # Keep this output separate so README can switch by theme.
-          # (The GIF above is the universally animated fallback.)
-
-      - name: Generate dark-mode SVG
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          svg_out_path: dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+          outputs: |
+            dist/github-contribution-grid-snake.gif
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
       - name: Publish generated assets to output branch
         uses: crazy-max/ghaction-github-pages@v5.0.0
