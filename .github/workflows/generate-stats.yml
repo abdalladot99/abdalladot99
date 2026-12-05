@@ -14,23 +14,75 @@ on:
 permissions:
   contents: write
 
+# Prevent two Analytics runs from trying to update the same image at once.
 concurrency:
   group: github-profile-analytics-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   stats:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout profile repository
+      - name: Checkout latest profile repository
         uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 0
 
       - name: Generate profile statistics SVG
         uses: cicirello/user-statistician@v1
         with:
+          image-file: images/userstats.svg
+          include-title: true
+          custom-title: "Abdalla's GitHub Analytics"
           colors: dark-dimmed
-          custom-title: Abdalla's GitHub Analytics
           max-languages: 12
           animated-language-chart: true
+          locale: en
+          border-radius: 6
+          show-border: true
+          small-title: false
+          category-order: "general, repositories, contributions, languages"
+          language-animation-speed: 10
+          image-width: 0
+          top-icon: default
+          fail-on-error: true
+          # The action must not push by itself: other profile workflows may
+          # update main at the same time. The next step safely rebases and retries.
+          commit-and-push: false
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit and push analytics with retry
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add images/userstats.svg
+
+          if git diff --cached --quiet; then
+            echo "Analytics image has not changed; nothing to commit."
+            exit 0
+          fi
+
+          git commit -m "Update GitHub analytics"
+
+          for attempt in 1 2 3 4 5; do
+            echo "Push attempt ${attempt}/5"
+            if git push origin HEAD:main; then
+              echo "Analytics image pushed successfully."
+              exit 0
+            fi
+
+            if [ "$attempt" -eq 5 ]; then
+              echo "Push failed after 5 attempts."
+              exit 1
+            fi
+
+            echo "Remote main changed during the push. Fetching and rebasing..."
+            git fetch origin main
+            git rebase origin/main
+          done
