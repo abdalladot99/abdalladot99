@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="230" viewBox="0 0 1100 230" role="img" aria-labelledby="title desc">
+  <title id="title">Developer terminal</title><desc id="desc">Backend and frontend build workflow</desc>
+  <rect x="1" y="1" width="1098" height="228" rx="16" fill="#0d1117" stroke="#334155" stroke-width="2"/>
+  <path d="M1 48H1099" stroke="#334155"/><rect x="22" y="18" width="12" height="12" rx="6" fill="#fb7185"/><rect x="46" y="18" width="12" height="12" rx="6" fill="#fbbf24"/><rect x="70" y="18" width="12" height="12" rx="6" fill="#34d399"/>
+  <text x="550" y="31" text-anchor="middle" font-family="Consolas, monospace" font-size="15" fill="#94a3b8">abdalla@developer: ~/workspace</text>
+  <g font-family="Consolas, Menlo, monospace" font-size="18">
+    <text x="36" y="83" fill="#34d399">$ dotnet build</text><text x="230" y="83" fill="#cbd5e1">Building backend services...</text>
+    <text x="36" y="119" fill="#34d399">$ npm run build</text><text x="230" y="119" fill="#cbd5e1">Compiling Angular application...</text>
+    <text x="36" y="155" fill="#34d399">$ git push origin main</text><text x="300" y="155" fill="#cbd5e1">Shipping production-ready code</text>
+    <text x="36" y="196" fill="#7dd3fc">✓ Clean architecture   ✓ Responsive UI   ✓ Reliable delivery</text>
+  </g>
+  <rect x="36" y="211" width="10" height="3" fill="#a78bfa"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+</svg>

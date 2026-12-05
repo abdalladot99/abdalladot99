@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">Abdalla Mohammed</title>
+  <desc id="desc">Full Stack .NET and Angular Developer</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080f20"/><stop offset="52%" stop-color="#122b52"/><stop offset="100%" stop-color="#075985"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"><animate attributeName="stop-color" values="#38bdf8;#a78bfa;#2dd4bf;#38bdf8" dur="8s" repeatCount="indefinite"/></stop>
+      <stop offset="100%" stop-color="#a78bfa"><animate attributeName="stop-color" values="#a78bfa;#2dd4bf;#38bdf8;#a78bfa" dur="8s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#93c5fd" stroke-opacity=".08" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1200" height="260" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="24" fill="url(#grid)"/>
+  <circle cx="1040" cy="-5" r="205" fill="#38bdf8" opacity=".08"><animate attributeName="r" values="190;215;190" dur="7s" repeatCount="indefinite"/></circle>
+  <circle cx="1080" cy="270" r="170" fill="#a78bfa" opacity=".09"><animate attributeName="opacity" values=".05;.14;.05" dur="6s" repeatCount="indefinite"/></circle>
+  <path d="M0 218 C220 180 340 260 560 216 S920 170 1200 220" fill="none" stroke="url(#accent)" stroke-width="3" opacity=".9"/>
+  <path d="M0 230 C230 195 370 270 600 230 S970 190 1200 235" fill="none" stroke="#38bdf8" stroke-width="1" opacity=".35"/>
+  <text x="600" y="112" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="2">ABDALLA MOHAMMED</text>
+  <text x="600" y="158" text-anchor="middle" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="500">Full Stack .NET &amp; Angular Developer</text>
+  <rect x="470" y="184" width="260" height="4" rx="2" fill="url(#accent)"><animate attributeName="width" values="180;300;180" dur="5s" repeatCount="indefinite"/><animate attributeName="x" values="510;450;510" dur="5s" repeatCount="indefinite"/></rect>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="Animated footer wave">
+  <defs><linearGradient id="footer" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#075985"/><stop offset=".5" stop-color="#172554"/><stop offset="1" stop-color="#0b1020"/></linearGradient></defs>
+  <path d="M0 35 C160 5 250 70 420 35 S720 5 900 35 S1080 65 1200 25 V120 H0Z" fill="url(#footer)"/>
+  <path d="M0 35 C160 5 250 70 420 35 S720 5 900 35 S1080 65 1200 25" fill="none" stroke="#38bdf8" stroke-width="2" opacity=".8"><animate attributeName="d" values="M0 35 C160 5 250 70 420 35 S720 5 900 35 S1080 65 1200 25;M0 30 C160 65 250 0 420 35 S720 65 900 30 S1080 0 1200 35;M0 35 C160 5 250 70 420 35 S720 5 900 35 S1080 65 1200 25" dur="8s" repeatCount="indefinite"/></path>
+</svg>
