@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="34" viewBox="0 0 1200 34" role="img" aria-label="Animated blue and violet divider">
+ <defs><linearGradient id="g"><stop offset="0" stop-color="#38bdf8"/><stop offset=".5" stop-color="#818cf8"/><stop offset="1" stop-color="#c084fc"/></linearGradient></defs>
+ <path d="M0 17H1200" stroke="#24344f" stroke-width="2"/>
+ <path d="M0 17H260" stroke="url(#g)" stroke-width="3" stroke-linecap="round" stroke-dasharray="35 18">
+  <animate attributeName="stroke-dashoffset" from="0" to="-106" dur="2.8s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values=".25;1;.25" dur="2.8s" repeatCount="indefinite"/>
+ </path>
+ <circle cx="600" cy="17" r="5" fill="#38bdf8"><animate attributeName="r" values="3;7;3" dur="2s" repeatCount="indefinite"/></circle>
+ <path d="M940 17H1200" stroke="url(#g)" stroke-width="3" stroke-linecap="round" stroke-dasharray="35 18">
+  <animate attributeName="stroke-dashoffset" from="0" to="106" dur="2.8s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values=".25;1;.25" dur="2.8s" repeatCount="indefinite"/>
+ </path>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="130" viewBox="0 0 900 130" role="img" aria-labelledby="t d">
+  <title id="t">Contribution snake setup</title><desc id="d">Run the Generate Contribution Snake workflow once to publish the animated contribution snake.</desc>
+  <rect x="1" y="1" width="898" height="128" rx="16" fill="#101827" stroke="#34445f" stroke-width="2"/>
+  <g fill="#1f2937">
+    <rect x="34" y="34" width="18" height="18" rx="4"/><rect x="60" y="34" width="18" height="18" rx="4"/><rect x="86" y="34" width="18" height="18" rx="4"/><rect x="112" y="34" width="18" height="18" rx="4"/><rect x="138" y="34" width="18" height="18" rx="4"/><rect x="164" y="34" width="18" height="18" rx="4"/><rect x="190" y="34" width="18" height="18" rx="4"/>
+    <rect x="34" y="60" width="18" height="18" rx="4"/><rect x="60" y="60" width="18" height="18" rx="4"/><rect x="86" y="60" width="18" height="18" rx="4"/><rect x="112" y="60" width="18" height="18" rx="4"/><rect x="138" y="60" width="18" height="18" rx="4"/><rect x="164" y="60" width="18" height="18" rx="4"/><rect x="190" y="60" width="18" height="18" rx="4"/>
+  </g>
+  <g fill="#0e7490"><rect x="60" y="34" width="18" height="18" rx="4"/><rect x="86" y="34" width="18" height="18" rx="4"/><rect x="112" y="34" width="18" height="18" rx="4"/></g>
+  <circle cx="199" cy="43" r="5" fill="#67e8f9"><animate attributeName="opacity" values="1;.3;1" dur="1s" repeatCount="indefinite"/></circle>
+  <text x="248" y="57" fill="#e2e8f0" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700">Your contribution snake will appear here</text>
+  <text x="248" y="88" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="16">Run Actions → Generate Contribution Snake once after uploading the files.</text>
+</svg>

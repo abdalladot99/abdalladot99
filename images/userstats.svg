@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="190" viewBox="0 0 980 190" role="img" aria-labelledby="t d">
+  <title id="t">GitHub analytics setup</title>
+  <desc id="d">This placeholder will be replaced automatically by the GitHub Analytics workflow.</desc>
+  <defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#0f766e"/><stop offset="1" stop-color="#4338ca"/></linearGradient></defs>
+  <rect x="1" y="1" width="978" height="188" rx="18" fill="#101827" stroke="#34445f" stroke-width="2"/>
+  <rect x="28" y="28" width="8" height="134" rx="4" fill="url(#g)"/>
+  <text x="62" y="78" fill="#e2e8f0" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700">GitHub Analytics are being prepared</text>
+  <text x="62" y="119" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="18">Open Actions → Generate GitHub Analytics → Run workflow</text>
+  <circle cx="910" cy="95" r="24" fill="none" stroke="#334155" stroke-width="7"/>
+  <path d="M910 71 A24 24 0 0 1 934 95" fill="none" stroke="#38bdf8" stroke-width="7" stroke-linecap="round">
+    <animateTransform attributeName="transform" type="rotate" from="0 910 95" to="360 910 95" dur="1.5s" repeatCount="indefinite"/>
+  </path>
+</svg>

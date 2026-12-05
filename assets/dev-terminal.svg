@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430" role="img" aria-labelledby="title desc">
+  <title id="title">Abdalla's developer terminal</title>
+  <desc id="desc">An animated terminal panel showing a full-stack .NET and Angular development workflow.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#111d35"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect x="8" y="8" width="884" height="414" rx="22" fill="url(#bg)" stroke="#294568" stroke-width="2"/>
+  <path d="M8 72H892" stroke="#294568" stroke-width="2"/>
+  <circle cx="39" cy="40" r="8" fill="#fb7185"/><circle cx="67" cy="40" r="8" fill="#fbbf24"/><circle cx="95" cy="40" r="8" fill="#34d399"/>
+  <text x="450" y="47" text-anchor="middle" fill="#9fb4d0" font-family="monospace" font-size="17">abdalla@dev-machine ~ /workspace</text>
+  <text x="48" y="121" fill="#38bdf8" font-family="monospace" font-size="20">$ dotnet build scalable-solution.sln</text>
+  <text x="48" y="160" fill="#86efac" font-family="monospace" font-size="18">✓ Backend architecture ready</text>
+  <text x="48" y="198" fill="#86efac" font-family="monospace" font-size="18">✓ Clean Architecture · DDD · CQRS</text>
+  <text x="48" y="236" fill="#38bdf8" font-family="monospace" font-size="20">$ ng build --configuration production</text>
+  <text x="48" y="275" fill="#86efac" font-family="monospace" font-size="18">✓ Angular application compiled</text>
+  <text x="48" y="313" fill="#86efac" font-family="monospace" font-size="18">✓ APIs · Authentication · Integrations</text>
+  <text x="48" y="365" fill="#c4b5fd" font-family="monospace" font-size="19">Ready to ship</text>
+  <rect x="200" y="348" width="12" height="23" rx="2" fill="#38bdf8" filter="url(#glow)">
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.45;0.5;0.95;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+  <path d="M48 391H850" stroke="url(#line)" stroke-width="2" stroke-linecap="round" stroke-dasharray="10 18" opacity=".8">
+    <animate attributeName="stroke-dashoffset" from="0" to="-112" dur="4s" repeatCount="indefinite"/>
+  </path>
+</svg>

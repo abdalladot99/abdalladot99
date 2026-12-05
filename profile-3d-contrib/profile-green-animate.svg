@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="150" viewBox="0 0 980 150" role="img" aria-labelledby="t d">
+  <title id="t">3D contribution calendar setup</title><desc id="d">This placeholder will be replaced by the Generate 3D Contributions workflow.</desc>
+  <rect x="1" y="1" width="978" height="148" rx="16" fill="#101827" stroke="#34445f" stroke-width="2"/>
+  <g transform="translate(34 38) skewY(-18)">
+    <g fill="#0e7490"><rect x="0" y="0" width="22" height="22" rx="3"/><rect x="28" y="0" width="22" height="22" rx="3"/><rect x="56" y="0" width="22" height="22" rx="3"/></g>
+    <g fill="#1d4ed8"><rect x="0" y="28" width="22" height="22" rx="3"/><rect x="28" y="28" width="22" height="22" rx="3"/><rect x="56" y="28" width="22" height="22" rx="3"/></g>
+    <g fill="#4338ca"><rect x="0" y="56" width="22" height="22" rx="3"/><rect x="28" y="56" width="22" height="22" rx="3"/><rect x="56" y="56" width="22" height="22" rx="3"/></g>
+  </g>
+  <text x="170" y="68" fill="#e2e8f0" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="700">3D contribution calendar is being generated</text>
+  <text x="170" y="101" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="17">Run Actions → Generate 3D Contributions once to create your personalized graph.</text>
+</svg>

@@ -1,0 +1,34 @@
+ملفات تحديث GitHub Profile README
+=================================
+
+المجلد يحتوي على:
+- README.md: ملف البروفايل الكامل.
+- assets/: صور GIF وSVG محلية مستخدمة في التصميم.
+- .github/workflows/generate-snake.yml: توليد Snake SVG وGIF ونشرهما على فرع output.
+- .github/workflows/generate-stats.yml: إنشاء بطاقة إحصائيات SVG داخل images/userstats.svg وتحديثها يومياً.
+- .github/workflows/generate-3d-contributions.yml: إنشاء صور تقويم المساهمات ثلاثية الأبعاد وتحديثها يومياً.
+- images/: مجلد مخصص لبطاقة الإحصائيات التي سيولدها GitHub Actions.
+
+طريقة التركيب:
+1) فك الضغط.
+2) انسخ محتويات المجلد github-profile-package-v2 كلها إلى جذر مستودع abdalladot99.
+   وافق على استبدال README.md فقط، وادمج مجلدي assets و.github، ولا تحذف أي ملفات أخرى في المستودع.
+3) نفّذ من Git Bash داخل مجلد المستودع:
+
+   git add README.md assets .github images
+   git commit -m "Upgrade GitHub profile README and visuals"
+   git push origin main
+
+4) افتح تبويب Actions في المستودع وشغّل هذه الـ workflows يدوياً أول مرة:
+   - Generate Contribution Snake
+   - Generate GitHub Analytics
+   - Generate 3D Contributions
+
+5) انتظر نجاح كل Workflow. الـ Snake ينشر ملفاته على فرع output. بطاقة الإحصائيات وصور 3D تُحفظ في main.
+
+مهم:
+- اسم المستودع لازم يظل abdalladot99 لأنه مستودع البروفايل.
+- لا ترفع مجلد github-profile-package-v2 نفسه داخل المستودع؛ ارفع محتوياته.
+- في Settings > Actions > General، تأكد أن Workflow permissions تسمح بالقراءة والكتابة (Read and write permissions)، لأن الـ workflows تحتاج تحديث الصور.
+- صور الإحصائيات الخارجية الإضافية قد تتأثر أحياناً بحدود خدماتها؛ بطاقة images/userstats.svg هي البطاقة المحلية المولدة من GitHub Actions.
+- ملفات 3D لا تظهر قبل أول تشغيل ناجح للـ Workflow.
